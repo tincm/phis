@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>FutureTech - Dịch vụ Tin học</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f0f2f5;
+}
+header{
+background:#0073e6;
+color:white;
+text-align:center;
+padding:20px;
+}
+nav{
+background:#004a99;
+text-align:center;
+padding:10px;
+}
+nav button{
+background:none;
+border:none;
+color:white;
+font-size:16px;
+margin:8px;
+cursor:pointer;
+font-weight:bold;
+}
+nav button:hover{
+color:yellow;
+}
+section{
+display:none;
+opacity:0;
+transition:opacity 0.5s;
+padding:20px;
+margin:20px;
+background:white;
+border-radius:6px;
+box-shadow:0 0 8px rgba(0,0,0,0.2);
+}
+section.active{
+display:block;
+opacity:1;
+}
+h2{
+color:#0073e6;
+}
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:10px;
+}
+th,td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+th{
+background:#0073e6;
+color:white;
+}
+tr:nth-child(even){
+background:#f2f2f2;
+}
+.box{
+border-left:5px solid #0073e6;
+padding:15px;
+background:#f9f9f9;
+}
+input,select{
+width:100%;
+padding:8px;
+margin:6px 0;
+box-sizing:border-box;
+}
+button.submit{
+background:#0073e6;
+color:white;
+padding:10px;
+border:none;
+cursor:pointer;
+}
+button.submit:hover{
+background:#004a99;
+}
+footer{
+background:#0073e6;
+color:white;
+text-align:center;
+padding:10px;
+margin-top:20px;
+}
+</style>
+<script>
+function showPage(page){
+let sections=document.querySelectorAll("section");
+sections.forEach(function(sec){
+sec.classList.remove("active");
+});
+document.getElementById(page).classList.add("active");
+}
+</script>
+</head>
+<body onload="showPage('gioithieu')">
+<header>
+<h1>CÔNG TY DỊCH VỤ TIN HỌC FUTURETECH</h1>
+<p>Sửa chữa - cài đặt - bảo trì máy tính</p>
+</header>
+<nav>
+<button onclick="showPage('gioithieu')">Giới thiệu</button>
+<button onclick="showPage('banggia')">Bảng giá</button>
+<button onclick="showPage('tuyendung')">Tuyển dụng</button>
+<button onclick="showPage('lienhe')">Liên hệ</button>
+<button onclick="showPage('thanhvien')">Thành viên</button>
+</nav>
+<section id="gioithieu">
+<h2>Giới thiệu</h2>
+<p><b>FutureTech</b> là công ty cung cấp các dịch vụ sửa chữa và cài đặt máy tính cho cá nhân và doanh nghiệp.</p>
+<p><b>Tầm nhìn:</b> Trở thành đơn vị dịch vụ công nghệ uy tín.</p>
+<p><b>Sứ mệnh:</b> Mang đến giải pháp công nghệ nhanh chóng và hiệu quả cho khách hàng.</p>
+</section>
+<section id="banggia">
+<h2>Bảng giá dịch vụ</h2>
+<table>
+<tr>
+<th>Dịch vụ</th>
+<th>Mô tả</th>
+<th>Giá</th>
+</tr>
+<tr>
+<td>Cài Windows</td>
+<td>Cài hệ điều hành và driver</td>
+<td>150.000đ</td>
+</tr>
+<tr>
+<td>Diệt virus</td>
+<td>Quét và xử lý virus</td>
+<td>100.000đ</td>
+</tr>
+<tr>
+<td>Vệ sinh máy</td>
+<td>Vệ sinh laptop và PC</td>
+<td>120.000đ</td>
+</tr>
+<tr>
+<td>Bấm dây mạng</td>
+<td>Lắp đặt mạng LAN</td>
+<td>50.000đ</td>
+</tr>
+</table>
+</section>
+<section id="tuyendung">
+<h2>Góc tuyển dụng</h2>
+<div class="box">
+<h3>Vị trí: Quản trị viên hệ thống</h3>
+<ul>
+<li>Quản lý hệ thống máy tính</li>
+<li>Cài đặt phần mềm</li>
+<li>Bảo trì hệ thống mạng</li>
+<li>Hỗ trợ kỹ thuật</li>
+</ul>
+<h3>Yêu cầu</h3>
+<ul>
+<li>Tốt nghiệp ngành Công nghệ thông tin</li>
+<li>Có kiến thức về mạng máy tính</li>
+<li>Chăm chỉ và có trách nhiệm</li>
+</ul>
+</div>
+</section>
+<section id="lienhe">
+<h2>Liên hệ đăng ký dịch vụ</h2>
+<form>
+<label>Họ và tên</label>
+<input type="text" required>
+<label>Số điện thoại</label>
+<input type="tel" required>
+<label>Dịch vụ</label>
+<select>
+<option>Cài Windows</option>
+<option>Diệt virus</option>
+<option>Vệ sinh máy</option>
+<option>Bấm dây mạng</option>
+</select>
+<label>Ghi chú</label>
+<input type="text">
+<button type="submit" class="submit">Gửi đăng ký</button>
+</form>
+</section>
+<section id="thanhvien">
+<h2>Thành viên thực hiện</h2>
+<table>
+<tr>
+<th>STT</th>
+<th>Họ và tên</th>
+</tr>
+<tr><td>1</td><td>Hăm Mách Ha Na Phis</td></tr>
+<tr><td>2</td><td>Trần Vĩnh Khởi</td></tr>
+<tr><td>3</td><td>Phạm Thị Minh Ngọc</td></tr>
+<tr><td>4</td><td>Nguyễn Đăng Huy</td></tr>
+<tr><td>5</td><td>Hồ Thị Kim Diệu Liên</td></tr>
+<tr><td>6</td><td>Nguyễn Trọng Trí</td></tr>
+<tr><td>7</td><td>Đào Ngọc Hà Vy</td></tr>
+</table>
+</section>
+<footer>
+<p>© FutureTech 2026</p>
+</footer>
+</body>
+</html>
